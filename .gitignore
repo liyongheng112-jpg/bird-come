@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.blend*
+*.glb
+*.gltf
+*.fbx
+*.zip
+.env*
+.DS_Store
+Thumbs.db
+workspace/

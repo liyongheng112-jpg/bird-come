@@ -1,0 +1,84 @@
+{
+  "rig": "BirdRig",
+  "action": "观察小样",
+  "blink_bone": "Head",
+  "poses": [
+    {
+      "frame": 1,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          0
+        ]
+      },
+      "blink": 0
+    },
+    {
+      "frame": 15,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          16
+        ]
+      },
+      "blink": 0
+    },
+    {
+      "frame": 18,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          17
+        ]
+      },
+      "blink": 1
+    },
+    {
+      "frame": 19,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          17
+        ]
+      },
+      "blink": 1
+    },
+    {
+      "frame": 24,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          18
+        ]
+      },
+      "blink": 0
+    },
+    {
+      "frame": 44,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          -18
+        ]
+      },
+      "blink": 0
+    },
+    {
+      "frame": 61,
+      "bones": {
+        "Head": [
+          0,
+          0,
+          0
+        ]
+      },
+      "blink": 0
+    }
+  ]
+}
