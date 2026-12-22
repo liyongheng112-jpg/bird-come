@@ -2,7 +2,9 @@
 
 **收翅时羽毛翻了面，落地时脚还在滑？让你的鸟从第一根骨骼到最后一次眨眼，都经得起慢放。**
 
-Bird Come 是给 Codex 用的鸟类骨骼动画技能。带上一张设定图、一只静态模型，或一份需要救场的 Blender 工程，从你手里已有的素材开始。
+**鸟来 Bird Come** 是一套可跨 AI 助手使用的鸟类建模与骨骼动画技能。你可以让支持技能的 Agent 读取它，也可以把制作指南交给常用的 AI 助手，或直接在 Blender 里跟着做。
+
+从一张设定图、一只静态模型，或一份需要救场的工程开始。给游戏引擎交付 **FBX**，给网页交付 **glTF / GLB**，给动画团队保留 **.blend**，也可以按管线选择 **USD、Alembic、OBJ** 等格式。[怎么选格式？](webmr-bird-character/references/formats.md)
 
 [三分钟上手](docs/guide.md) · [准备文件](docs/inputs.md) · [按鸟种选动作](webmr-bird-character/references/species.md) · [常见返工](webmr-bird-character/references/fixes.md) · [English](docs/english.md)
 
@@ -18,20 +20,20 @@ Bird Come 是给 Codex 用的鸟类骨骼动画技能。带上一张设定图、
 
 ## 先试一句话
 
-将仓库内的 [webmr-bird-character](webmr-bird-character/SKILL.md) 文件夹完整复制到个人 Codex 技能目录，重新打开会话。详细命令见[手册](docs/guide.md)。
+把 [SKILL.md](webmr-bird-character/SKILL.md) 和相关参考文档交给你的助手，或按[使用手册](docs/guide.md)安装完整技能。
 
 ~~~text
-使用 $webmr-bird-character。我有一只还不会飞的雏鸟，素材在 chick/。
+请按 Bird Come 的制作流程工作。我有一只还不会飞的雏鸟，素材在 chick/。
 先检查模型和贴图，再给我一份动作清单。保留眨眼和索食，
-不要成年鸟的起飞。确认后批量制作，最后交付一个 GLB。
+不要成年鸟的起飞。确认后批量制作，保留 Blender 母版，另交付带骨骼动画的 FBX。
 ~~~
 
 ## 你能拿到什么
 
 - **只有图片**　可以先拿到分件建议、补图清单、装配标记与动作计划。
 - **已有模型和 Blender**　可以让 Agent 为实际角色编写脚本，制作骨架、权重、羽翼、眼睑和独立动作，并输出可编辑工程。
-- **已有 GLB**　可先清点片段、骨骼与依赖，再按项目条件制作网页预览、对照测试和压缩版本。
+- **已有动画资产**　可规划格式转换、动作拆分或合并，检查骨轴、位移、材质与播放效果。GLB 另有专用清点脚本。
 
-随仓库提供项目初始化、Blender 工程检查、[观察动作生成](webmr-bird-character/assets/look.json)和 GLB 清点四个工具。制作依赖 Agent、实际素材与本地软件。没有内置角色模型、通用自动蒙皮器或第三方建模额度。默认先确认一次动作清单，再整批制作。支持逐步验收。
+随仓库提供项目初始化、Blender 工程检查、[观察动作生成](webmr-bird-character/assets/look.json)和 GLB 清点四个工具。实际读写能力取决于本机软件、插件和目标导入器。没有内置角色模型、通用自动蒙皮器或第三方建模额度。默认先确认一次动作清单，再整批制作。支持逐步验收。
 
 **从哪里开始？** [下载后安装与第一次运行](docs/guide.md) · [直接复制需求表](docs/inputs.md) · [查看朱鹮动作时序示例](webmr-bird-character/references/ibis.md)

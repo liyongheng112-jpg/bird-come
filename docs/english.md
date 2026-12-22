@@ -1,6 +1,12 @@
-# Bird Come · A bird animation skill for Codex
+# Bird Come · Bird rigging and animation across AI assistants
 
 A perching bird needs toe contact. A swimming penguin needs a waterline. Start with the movement your shot needs, then choose controls, contact tests and export settings.
+
+Use the skill folder with an agent that reads SKILL.md, share relevant guides with a chat assistant, or follow the workflow manually. The Blender scripts run locally. A text-only assistant can help plan and write code without accessing your project.
+
+Choose delivery by destination. Keep a .blend master for editing, consider FBX for game engines, glTF or GLB for the web, USD for scene exchange, Alembic for baked geometry, and OBJ for static meshes. Check the actual exporter and importer for support. The bundled asset inventory reads GLB only.
+
+### Codex setup example
 
 Copy the entire [webmr-bird-character](../webmr-bird-character/SKILL.md) folder into your Codex skills directory, usually `~/.codex/skills/`. Back up an existing installation first. Start a new session and try this prompt.
 

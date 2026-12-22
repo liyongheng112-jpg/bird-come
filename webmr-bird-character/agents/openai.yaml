@@ -1,4 +1,4 @@
 interface:
   display_name: "鸟来-Bird Come-鸟类骨骼动画生成"
-  short_description: "从参考图到可播放的鸟类角色，按体型设计骨架、眨眼、运动与 GLB 动作库"
+  short_description: "从参考图到可播放的鸟类角色，按体型设计骨架、眨眼、运动与多格式交付"
   default_prompt: "使用 $webmr-bird-character 检查我提供的鸟类素材，按体型和运动环境提出分件、骨架与动作清单。"

@@ -1,6 +1,12 @@
 # 使用手册
 
-## 1 · 安装
+## 1 · 选择使用方式
+
+- **支持 SKILL.md 的 Agent**　下载并解压仓库，把完整的 webmr-bird-character 文件夹放进该工具指定的技能目录。保留 scripts、assets 和 references 的相对位置。按工具自己的语法调用。
+- **通用对话助手**　上传或粘贴 [SKILL.md](../webmr-bird-character/SKILL.md) 和本阶段相关的参考文件。提示它“按 Bird Come 的流程检查我提供的素材，先列可行方案和所需工具”。没有本地文件执行权限时，可让助手写脚本，由你检查后在本地运行。
+- **手动使用**　跟随[形态选择表](../webmr-bird-character/references/species.md)和[装配指南](../webmr-bird-character/references/model.md)操作。第 3 节和第 4 节的命令可独立运行。
+
+### Codex 安装示例
 
 准备一个支持本地技能的 Codex 环境。下载仓库 ZIP 并解压，复制其中的 `webmr-bird-character` 文件夹，确保 SKILL.md 在它的第一层。个人安装位置通常是 `~/.codex/skills/webmr-bird-character`。若配置了其他 CODEX_HOME，改用那个目录。已有同名技能请先备份，避免嵌套复制。
 
@@ -25,6 +31,14 @@ test ! -e "$HOME/.codex/skills/webmr-bird-character" && cp -R webmr-bird-charact
 打开新会话，输入 `$webmr-bird-character`。界面显示名为「鸟来-Bird Come-鸟类骨骼动画生成」。若未识别，检查文件夹层级和技能目录。
 
 ## 2 · 第一次对话
+
+下面以 Codex 和网页项目举例。其他工具可将调用标识换成“按 Bird Come 技能执行”。请注明目标软件、版本、格式和要保留的内容。参见[交付格式选择表](../webmr-bird-character/references/formats.md)。
+
+~~~text
+源文件是 parrot.fbx 和 textures/，目标是游戏引擎。
+请保留骨名和原地位移，输出一份可编辑 .blend 和按动作拆分的 FBX。
+在目标引擎里检查抓枝与眨眼。如果无法运行引擎，请列出未验证项。
+~~~
 
 准备[输入文件](inputs.md)，在个人工作区发出请求。没有模型也可以先讨论分件。
 
@@ -66,7 +80,7 @@ blender -b --factory-startup --disable-autoexec "bird.blend" --python-exit-code 
 
 - blink_bone 指向已有 Blink 属性及眼睑驱动的骨。没有控制器时可先删除 blink_bone 字段测试姿态，再按[眼睑制作说明](../webmr-bird-character/references/blink.md)建好控制器。属性本身不会生成眼睑网格。
 - 工具按关键姿态逐帧插值，保留场景帧率。它在新副本中重置骨骼变换、关闭该骨架的 NLA 叠加并激活新动作。适合直控骨，约束或 IK 骨架应映射到控制骨并检查实际姿态。
-- 输出目录必须存在，输出文件和新动作不可重名。原工程保持原样。检查第 18 帧闭眼和第 61 帧复位。继续让 Agent 完成分区绑定和 GLB 烘焙。
+- 输出目录必须存在，输出文件和新动作不可重名。原工程保持原样。检查第 18 帧闭眼和第 61 帧复位。继续让 Agent 完成分区绑定和目标格式所需的动画烘焙。
 
 ## 5 · 验收与排错
 
