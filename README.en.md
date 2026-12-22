@@ -6,6 +6,16 @@
 
 Bird Come is a bird modeling, rigging and animation workflow for AI assistants and human artists. Install the skill in a compatible agent, share individual guides with a chat assistant, or follow them yourself in Blender.
 
+![An adult crested ibis folds both wings against its sides and spreads them again](docs/media/ibis-wings.gif)
+
+**Wing spread and fold** · Watch the wrists guide the flight feathers back along the body.
+
+| Wingbeat · The shoulder leads and the tip follows | Looking around · Watch for two blinks |
+|:---:|:---:|
+| ![A continuous wingbeat seen from a three-quarter angle](docs/media/ibis-flight.gif) | ![The ibis turns its head both ways and blinks twice](docs/media/ibis-look.gif) |
+
+All three loops show the same adult crested ibis at the original playback speed in our WebMR player.
+
 Start with a sketch, a static mesh or a rig that needs fixing. Keep an editable **.blend**, deliver **FBX** to a game engine or **glTF / GLB** to the web, or choose **USD, Alembic or OBJ** for other pipelines. [Choose a format](webmr-bird-character/references/formats.en.md)
 
 [Quick start](docs/guide.en.md) · [Input checklist](docs/inputs.en.md) · [All English resources](docs/english.md) · [Troubleshooting](webmr-bird-character/references/fixes.en.md)

@@ -6,6 +6,16 @@
 
 **鸟来 Bird Come** 是一套可跨 AI 助手使用的鸟类建模与骨骼动画技能。你可以让支持技能的 Agent 读取它，也可以把制作指南交给常用的 AI 助手，或直接在 Blender 里跟着做。
 
+![成年朱鹮从展翅到双翼贴身收拢，再次展开](docs/media/ibis-wings.gif)
+
+**成年鹮鹮 · 展翅与收翅**　看腕部怎样带着飞羽折回，沿身体两侧收好。
+
+| 循环扑翼 · 肩部先发力，翼尖跟随 | 转头观察 · 留意两次眨眼 |
+|:---:|:---:|
+| ![侧前方看朱鹮连续扑翼](docs/media/ibis-flight.gif) | ![朱鹮转头观察两侧并自然眨眼](docs/media/ibis-look.gif) |
+
+三组镜头均来自同一只成年朱鹮的 WebMR 成片，按原速循环播放。
+
 从一张设定图、一只静态模型，或一份需要救场的工程开始。给游戏引擎交付 **FBX**，给网页交付 **glTF / GLB**，给动画团队保留 **.blend**，也可以按管线选择 **USD、Alembic、OBJ** 等格式。[怎么选格式？](webmr-bird-character/references/formats.md)
 
 [三分钟上手](docs/guide.md) · [准备文件](docs/inputs.md) · [按鸟种选动作](webmr-bird-character/references/species.md) · [常见返工](webmr-bird-character/references/fixes.md) · [English index](docs/english.md)
