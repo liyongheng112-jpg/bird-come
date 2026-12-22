@@ -1,12 +1,14 @@
 # 鸟来 · Bird Come
 
+[English](README.en.md)
+
 **收翅时羽毛翻了面，落地时脚还在滑？让你的鸟从第一根骨骼到最后一次眨眼，都经得起慢放。**
 
 **鸟来 Bird Come** 是一套可跨 AI 助手使用的鸟类建模与骨骼动画技能。你可以让支持技能的 Agent 读取它，也可以把制作指南交给常用的 AI 助手，或直接在 Blender 里跟着做。
 
 从一张设定图、一只静态模型，或一份需要救场的工程开始。给游戏引擎交付 **FBX**，给网页交付 **glTF / GLB**，给动画团队保留 **.blend**，也可以按管线选择 **USD、Alembic、OBJ** 等格式。[怎么选格式？](webmr-bird-character/references/formats.md)
 
-[三分钟上手](docs/guide.md) · [准备文件](docs/inputs.md) · [按鸟种选动作](webmr-bird-character/references/species.md) · [常见返工](webmr-bird-character/references/fixes.md) · [English](docs/english.md)
+[三分钟上手](docs/guide.md) · [准备文件](docs/inputs.md) · [按鸟种选动作](webmr-bird-character/references/species.md) · [常见返工](webmr-bird-character/references/fixes.md) · [English index](docs/english.md)
 
 ## 一只鸟，三种完全不同的任务
 

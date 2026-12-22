@@ -1,9 +1,11 @@
 ---
 name: webmr-bird-character
-description: 可跨 AI 助手使用的鸟类建模、绑定与骨骼动画工作流。结合 Blender 和 Python 制作、修复和验证角色。适用于任意鸟种、雏鸟或成鸟、写实或风格化设计，包括不能飞的鸟。可从参考图、静态网格、已有绑定或多种格式的资产 开始，处理羽翼和鳍状翼、喙、眨眼、足趾、游泳、行走、飞行、动作衔接及游戏、影视与网页交付。按目标选择 .blend、FBX、glTF、GLB、USD、Alembic、OBJ 等格式。
+description: 可跨 AI 助手使用的鸟类建模、绑定与骨骼动画工作流。结合 Blender 和 Python 制作、修复和验证角色。适用于任意鸟种、雏鸟或成鸟、写实或风格化设计，包括不能飞的鸟。可从参考图、静态网格、已有绑定或多种格式的资产开始，处理羽翼和鳍状翼、喙、眨眼、足趾、游泳、行走、飞行、动作衔接及游戏、影视与网页交付。按目标选择 .blend、FBX、glTF、GLB、USD、Alembic、OBJ 等格式。 Use Bird Come for bird modeling, rigging, blinking, animation and multi-format delivery in Blender.
 ---
 
 # 鸟来-Bird Come-鸟类骨骼动画生成
+
+[English](SKILL.en.md) — For English requests, follow the English instructions and templates linked here.
 
 ## 使用环境
 
@@ -23,7 +25,7 @@ description: 可跨 AI 助手使用的鸟类建模、绑定与骨骼动画工作
 3. 正式动画前列出建议保留、可选、跳过的动作，写明用途、起止姿态、循环或单次、接触和位移归属。在对话中请用户一次确认，已有明确清单就直接沿用。确认后整批制作并统一验收，用户要求逐项时再分步。清单确认与成片通过分别记录。
 4. 按[动作与位移](references/animation.md)独立命名 Action，按[目标格式](references/formats.md)和用户要求合并或分段交付。网页项目可默认合入一个 GLB。提供单段和连播预览，检查跨动作复位。优先复用现有预览器，缺少运行环境则说明实际测试范围。
 5. 按[导出与回归](references/export.md)核验。保留兼容版。未经授权不减面、降低分辨率或降采样。局部改动检查受影响的片段和接点，共享骨架、绑定、导出或压缩变化则复核全库。性能测试按需执行。
-6. 更新角色卡入口、动作表、阶段验收。交付时说明结果、未验证部分与风险。用户指定运行目录时，保留原件，复制最终运行文件及必要依赖 并比对 SHA-256。不要把个人工程或绝对路径写进公共技能。历史项目经验见[朱鹮案例](references/ibis.md)。
+6. 更新角色卡入口、动作表、阶段验收。交付时说明结果、未验证部分与风险。用户指定运行目录时，保留原件，复制最终运行文件及必要依赖并比对 SHA-256。不要把个人工程或绝对路径写进公共技能。历史项目经验见[朱鹮案例](references/ibis.md)。
 
 ## 随附工具
 

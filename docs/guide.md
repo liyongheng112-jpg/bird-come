@@ -1,5 +1,7 @@
 # 使用手册
 
+[English](guide.en.md)
+
 ## 1 · 选择使用方式
 
 - **支持 SKILL.md 的 Agent**　下载并解压仓库，把完整的 webmr-bird-character 文件夹放进该工具指定的技能目录。保留 scripts、assets 和 references 的相对位置。按工具自己的语法调用。
@@ -92,3 +94,17 @@ blender -b --factory-startup --disable-autoexec "bird.blend" --python-exit-code 
 - **命令找不到 Blender**　改用可执行文件完整路径。PowerShell 调用带引号的路径时前置调用运算符 &。
 
 运行 `python tests/check.py` 检查模板与工具。运行 `python tests/check.py --blender blender` 还会在临时目录创建测试骨架，写入小样、重新打开并验证控制值。这项测试不验证具体鸟种的造型或真实眼睑遮挡。
+
+## 英文版与模板对照
+
+项目初始化和 GLB 清点工具默认使用中文，命令末尾添加 `--lang en` 可使用英文。英文界面可将安装副本里的 [openai.en.yaml](../webmr-bird-character/agents/openai.en.yaml) 复制为 agents/openai.yaml。技能调用名保持不变。
+
+| 中文 | English |
+|---|---|
+| [角色卡.md](../webmr-bird-character/assets/templates/角色卡.md) | [character.md](../webmr-bird-character/assets/templates/en/character.md) |
+| [部件清单.csv](../webmr-bird-character/assets/templates/部件清单.csv) | [parts.csv](../webmr-bird-character/assets/templates/en/parts.csv) |
+| [动作表.csv](../webmr-bird-character/assets/templates/动作表.csv) | [clips.csv](../webmr-bird-character/assets/templates/en/clips.csv) |
+| [阶段验收.csv](../webmr-bird-character/assets/templates/阶段验收.csv) | [review.csv](../webmr-bird-character/assets/templates/en/review.csv) |
+| [交接记录.md](../webmr-bird-character/assets/templates/交接记录.md) | [handoff.md](../webmr-bird-character/assets/templates/en/handoff.md) |
+| [启动说明.md](../webmr-bird-character/assets/templates/启动说明.md) | [resume.md](../webmr-bird-character/assets/templates/en/resume.md) |
+| [观察样例](../webmr-bird-character/assets/look.json) | [Look around](../webmr-bird-character/assets/look.en.json) |

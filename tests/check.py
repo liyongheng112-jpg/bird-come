@@ -24,7 +24,7 @@ def run(*cmd, ok=True):
     return proc.stdout
 
 
-for path in [root / "README.md", *skill.rglob("*.md"), *(root / "docs").glob("*.md")]:
+for path in [root / "README.md", root / "README.en.md", *skill.rglob("*.md"), *(root / "docs").glob("*.md")]:
     for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding="utf-8")):
         if "://" not in link:
             assert (path.parent / link.split("#")[0]).exists(), link
@@ -36,12 +36,23 @@ with tempfile.TemporaryDirectory() as td:
     for path in (folder / "小鸟").glob("*.csv"):
         rows = list(csv.reader(path.open(encoding="utf-8-sig")))
         assert all(len(row) == len(rows[0]) for row in rows)
+    run(*init[:4], "Finch", "--parent", folder, "--lang", "en")
+    en = folder / "Finch"
+    assert "Finch" in (en / "character.md").read_text(encoding="utf-8")
+    for zh_name, en_name in zip(["部件清单", "动作表", "阶段验收"], ["parts", "clips", "review"]):
+        def shape(file):
+            with file.open(encoding="utf-8-sig") as stream:
+                return [len(row) for row in csv.reader(stream)]
+        assert shape(en / (en_name + ".csv")) == shape(folder / "小鸟" / (zh_name + ".csv"))
     data = b'{"asset":{"version":"2.0"}} '
     path = folder / "empty.glb"
     path.write_bytes(struct.pack("<4sIII4s", b"glTF", 2, 20+len(data), len(data), b"JSON")+data)
     inv = [sys.executable, "-X", "utf8", scripts / "glb_inventory.py", path]
     assert json.loads(run(*inv))["clipCount"] == 0
+    assert json.loads(run(*inv, "--lang", "en"))["clipCount"] == 0
     path.write_bytes(b"broken")
+    err = subprocess.run([*inv, "--lang", "en"], capture_output=True)
+    assert err.returncode and b"Invalid GLB" in err.stderr
     run(*inv, ok=False)
     if args.blender:
         src, dst = folder / "rig.blend", folder / "clip.blend"
@@ -57,6 +68,7 @@ bpy.ops.wm.save_as_mainfile(filepath={str(src)!r})
 """
         run(*base, "--python-expr", code)
         bake = [*base, src, "-P", scripts / "pose_clip.py", "--", skill / "assets/look.json", dst]
+        bake[-2] = skill / "assets/look.en.json"
         run(*bake)
         run(*bake, ok=False)
         probe = """import bpy

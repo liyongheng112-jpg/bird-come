@@ -1,23 +1,26 @@
-# Bird Come · Bird rigging and animation across AI assistants
+# Bird Come · English documentation
 
-A perching bird needs toe contact. A swimming penguin needs a waterline. Start with the movement your shot needs, then choose controls, contact tests and export settings.
+[English homepage](../README.en.md) · [中文首页](../README.md)
 
-Use the skill folder with an agent that reads SKILL.md, share relevant guides with a chat assistant, or follow the workflow manually. The Blender scripts run locally. A text-only assistant can help plan and write code without accessing your project.
+## Get started
 
-Choose delivery by destination. Keep a .blend master for editing, consider FBX for game engines, glTF or GLB for the web, USD for scene exchange, Alembic for baked geometry, and OBJ for static meshes. Check the actual exporter and importer for support. The bundled asset inventory reads GLB only.
+1. [Install the skill or use the guides independently](guide.en.md).
+2. [Gather source files and copy a production brief](inputs.en.md).
+3. [Read the full agent workflow](../webmr-bird-character/SKILL.en.md).
 
-### Codex setup example
+## Production references
 
-Copy the entire [webmr-bird-character](../webmr-bird-character/SKILL.md) folder into your Codex skills directory, usually `~/.codex/skills/`. Back up an existing installation first. Start a new session and try this prompt.
+| Task | Guide |
+|---|---|
+| Decide how the bird moves | [Anatomy and movement](../webmr-bird-character/references/species.en.md) |
+| Plan parts, build a wing and bind the rig | [Modeling and rigging](../webmr-bird-character/references/model.en.md) |
+| Make the eyelids follow the head | [Blink setup](../webmr-bird-character/references/blink.en.md) |
+| Design transitions and root motion | [Animation](../webmr-bird-character/references/animation.en.md) |
+| Study an existing sequence | [Crested ibis case study](../webmr-bird-character/references/ibis.en.md) |
+| Track down clipping and drift | [Troubleshooting](../webmr-bird-character/references/fixes.en.md) |
+| Choose a delivery format | [Format guide](../webmr-bird-character/references/formats.en.md) |
+| Verify exported assets | [Export and regression checks](../webmr-bird-character/references/export.en.md) |
 
-~~~text
-Use $webmr-bird-character. My source is bird.blend. This juvenile cannot fly yet.
-Inspect the existing rig, plan a feeding and resting sequence with blinks,
-then wait for my clip list approval. Keep the source intact. Reply in English.
-~~~
+## Editable resources
 
-Reference images are enough for planning. For rigging, bring a mesh with its textures. For animation edits, include the latest editable project and existing controls. For web debugging, share the GLB, clip name, time and target loader. No bird models or commercial generation services are bundled.
-
-The skill includes Python utilities for project setup and GLB inspection, a Blender scene audit, and a JSON-driven pose baker for an existing rig. The agent adapts the remaining modeling and animation work to each project. See the [Chinese manual](guide.md) for commands and [input checklist](inputs.md) for examples.
-
-Run `python tests/check.py --blender blender` from the repository root to test the tools using a temporary armature.
+[Character brief](../webmr-bird-character/assets/templates/en/character.md) · [Parts](../webmr-bird-character/assets/templates/en/parts.csv) · [Clips](../webmr-bird-character/assets/templates/en/clips.csv) · [Review stages](../webmr-bird-character/assets/templates/en/review.csv) · [Handoff](../webmr-bird-character/assets/templates/en/handoff.md) · [Resume prompt](../webmr-bird-character/assets/templates/en/resume.md) · [Pose example](../webmr-bird-character/assets/look.en.json)

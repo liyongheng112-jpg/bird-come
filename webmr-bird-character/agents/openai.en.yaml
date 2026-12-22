@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bird Come · Bird Rigging and Animation"
+  short_description: "Rig birds, animate blinks and motion, and plan exports"
+  default_prompt: "Use $webmr-bird-character to review my bird assets and propose parts, a rig and a clip list suited to the bird’s anatomy and environment. Reply in English."

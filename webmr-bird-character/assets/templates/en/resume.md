@@ -1,0 +1,1 @@
+Continue {{character}} with Bird Come. Check the character brief, latest manual edits and clip sheet first. Preserve the approved scope and blink settings. Produce the confirmed list as a batch and review it together.
